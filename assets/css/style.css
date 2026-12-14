@@ -341,6 +341,14 @@ body::before {
   background: #2c4a1f url("../img/salinas-bg.jpg") center / cover no-repeat;
 }
 
+/* Phones and small tablets: the background sits behind the page sheet, so a
+   900px copy (about 120 KB instead of 545 KB) looks the same there. */
+@media (max-width: 900px) {
+  body::before {
+    background-image: url("../img/salinas-bg-900.jpg");
+  }
+}
+
 .site-header,
 main,
 .site-footer {
