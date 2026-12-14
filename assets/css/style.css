@@ -233,7 +233,7 @@ mark { background: var(--yellow); color: var(--ink); padding: 0 .25em; }
 .contact-dl dd a:hover { text-decoration: underline; }
 
 /* Feature split (form download, video, etc.) */
-.feature { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; }
+.feature { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; }
 .feature img { width: 100%; border: 1px solid var(--rule); border-radius: var(--radius); }
 .feature h2 { margin-bottom: .75rem; }
 .feature .btn-row { margin-top: 1.25rem; }
